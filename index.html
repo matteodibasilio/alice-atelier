@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alice Atelier — Crochê artesanal feito à mão sob encomenda para casa e mesa posta em Anápolis e envio para todo o Brasil.">
+  <title>Alice Atelier | Crochê Artesanal para Casa & Mesa Posta</title>
+
+  <!-- Fallback tipográfico próximo à Cochin para Windows/Android -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Barra superior discreta com informações de atendimento -->
+  <div class="top-ribbon">
+    <span>Feito à mão sob encomenda</span>
+    <span class="dot" aria-hidden="true">•</span>
+    <span>Anápolis e região + envio pelos Correios</span>
+  </div>
+
+  <!-- Cabeçalho Editorial / Hero -->
+  <header class="hero">
+    <nav class="nav-editorial" aria-label="Navegação principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#historia">O Ateliê</a>
+      <a href="#encomendas">Como Encomendar</a>
+      <a href="#cuidados">Cuidados</a>
+    </nav>
+
+    <div class="hero-brand">
+      <div class="logo-frame">
+        <img src="img/logo.jpg" alt="Emblema Alice Atelier com agulhas de crochê cruzadas e novelo lilás e rosa" class="brand-logo">
+      </div>
+      <p class="hero-kicker">Artesanato Têxtil &bull; Peças Únicas</p>
+      <h1>Crochê feito à mão para vestir a casa e celebrar a mesa posta.</h1>
+      <p class="hero-lead">
+        Cada ponto é tecido com calma e atenção aos detalhes, transformando fios selecionados em peças exclusivas para o seu lar.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn btn-primary">Explorar peças</a>
+        <a href="#" class="btn btn-outline" data-whatsapp-peca="uma peça personalizada do Alice Atelier">Conversar no WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção 1: Catálogo Lookbook -->
+    <section id="catalogo" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Coleção & Encomendas</span>
+        <h2>Peças do Ateliê</h2>
+        <p>Produção exclusiva sob encomenda. Cores e medidas podem ser adaptadas ao seu ambiente.</p>
+
+        <!-- Filtro de categorias -->
+        <div class="filter-bar" role="group" aria-label="Filtrar peças por ambiente">
+          <button type="button" class="filter-btn active" data-filter="todos">Todas as peças</button>
+          <button type="button" class="filter-btn" data-filter="mesa">Mesa Posta</button>
+          <button type="button" class="filter-btn" data-filter="casa">Casa & Banho</button>
+        </div>
+      </div>
+
+      <!-- Grid Assimétrico de Destaques Fotográficos -->
+      <div class="catalog-grid">
+        <!-- Peça 1: Jogo de Mesa Posta / Sousplats -->
+        <article class="piece-card featured" data-category="mesa">
+          <div class="piece-media">
+            <span class="piece-badge">Mesa Posta</span>
+            <img src="img/sousplat.jpg" alt="Jogo de sousplats em crochê cru e amarelo com acabamento em leques sobre mesa de jantar" loading="lazy">
+          </div>
+          <div class="piece-body">
+            <div class="piece-meta">
+              <span>5 peças na composição</span>
+              <span>Cores personalizáveis</span>
+            </div>
+            <h3>Jogo de Sousplat & Centro de Mesa</h3>
+            <p>
+              Conjunto artesanal composto por quatro sousplats bicolores em cru e amarelo com bico em leques e um centro de mesa redondo em ponto fechado. Ideal para composições acolhedoras no dia a dia ou ocasiões especiais.
+            </p>
+            <div class="piece-footer">
+              <span class="price-note">Orçamento sob consulta</span>
+              <a href="#" class="btn btn-primary btn-sm" data-whatsapp-peca="Jogo de Sousplat e Centro de Mesa">
+                Solicitar orçamento
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Peça 2: Jogo de Banheiro -->
+        <article class="piece-card featured" data-category="casa">
+          <div class="piece-media">
+            <span class="piece-badge">Casa & Banho</span>
+            <img src="img/Toilet.jpg" alt="Jogo de banheiro em crochê oval com centro rosê, barrado branco e detalhes de tulipas" loading="lazy">
+          </div>
+          <div class="piece-body">
+            <div class="piece-meta">
+              <span>3 peças ovais</span>
+              <span>Acabamento delicado</span>
+            </div>
+            <h3>Jogo de Banheiro Tulipas</h3>
+            <p>
+              Conjunto completo com dois tapetes ovais de piso e capa para tampa do vaso sanitário. Confeccionado em tom rosê com barrado branco rendado e delicada carreira em relevo inspirada em tulipas.
+            </p>
+            <div class="piece-footer">
+              <span class="price-note">Orçamento sob consulta</span>
+              <a href="#" class="btn btn-primary btn-sm" data-whatsapp-peca="Jogo de Banheiro Tulipas (3 peças)">
+                Solicitar orçamento
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Vitrine Complementar (Modelos Tradicionais sob Encomenda) -->
+      <div class="custom-orders-strip">
+        <div class="strip-intro">
+          <span class="section-tag">Outros Modelos</span>
+          <h3>Encomendas Tradicionais</h3>
+          <p>Além dos conjuntos em destaque, o ateliê produz peças avulsas sob medida na paleta de sua preferência:</p>
+        </div>
+
+        <div class="mini-catalog">
+          <article class="mini-card" data-category="casa">
+            <h4>Tapete Simples</h4>
+            <p>Modelo versátil e estruturado para quartos, entradas ou ao lado da cama, com pontos firmes e excelente caimento.</p>
+            <a href="#" class="text-link" data-whatsapp-peca="Tapete Simples em crochê">Consultar medidas &rarr;</a>
+          </article>
+
+          <article class="mini-card" data-category="casa">
+            <h4>Passadeira</h4>
+            <p>Peça alongada feita sob medida para corredores, cozinhas ou pés de cama, unindo resistência e acabamento artesanal.</p>
+            <a href="#" class="text-link" data-whatsapp-peca="Passadeira em crochê">Consultar medidas &rarr;</a>
+          </article>
+
+          <article class="mini-card" data-category="mesa">
+            <h4>Jogo Americano Tradicional</h4>
+            <p>Peças individuais em formatos redondos ou retangulares para compor mesas postas completas com facilidade na manutenção.</p>
+            <a href="#" class="text-link" data-whatsapp-peca="Jogo Americano Tradicional">Consultar medidas &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: História & Ofício -->
+    <section id="historia" class="story-section">
+      <div class="container story-grid">
+        <div class="story-ornament" aria-hidden="true">
+          <div class="thread-card">
+            <span class="thread-year">Tradição & Afeto</span>
+            <blockquote>
+              “Dos primeiros pontos ao lado da minha avó materna até cada peça única tecida hoje no ateliê.”
+            </blockquote>
+            <div class="palette-dots">
+              <span style="background: var(--rosa-pastel);"></span>
+              <span style="background: var(--lilas-suave);"></span>
+              <span style="background: var(--amarelo-ponto);"></span>
+              <span style="background: var(--marrom-cafe);"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content">
+          <span class="section-tag">Sobre o Ateliê</span>
+          <h2>Um ofício aprendido em família</h2>
+          <p>
+            A história do <strong>Alice Atelier</strong> começou de forma afetiva, acompanhando minha avó materna em suas aulas de crochê. Foi nesse ambiente de troca e paciência que a professora dela me ensinou a tecer meu primeiro tapete.
+          </p>
+          <p>
+            Desde aquele primeiro trabalho, o crochê deixou de ser apenas curiosidade para se tornar expressão de cuidado. Hoje, cada encomenda é produzida individualmente, priorizando qualidade dos fios, firmeza nos pontos e exclusividade para levar aconchego à casa de cada cliente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: Como Encomendar -->
+    <section id="encomendas" class="section container">
+      <div class="section-header">
+        <span class="section-tag">Atendimento</span>
+        <h2>Como funciona sua encomenda</h2>
+        <p>Processo transparente e direto pelo WhatsApp, do primeiro contato até a entrega.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <h3>Orçamento sob consulta</h3>
+          <p>Escolha o modelo desejado e envie suas preferências de cores e dimensões pelo WhatsApp para receber o orçamento detalhado.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <h3>Prazo de 20 a 40 dias</h3>
+          <p>Por ser um trabalho inteiramente manual e sem produção em série, cada encomenda leva de 20 a 40 dias corridos para ser confeccionada.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <h3>Entrega em Anápolis ou Correios</h3>
+          <p>Realizamos entregas em Anápolis e região, além de envio para outras localidades pelos Correios (taxa de envio calculada no atendimento).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Etiqueta de Cuidados (Identidade Visual da Logo) -->
+    <section id="cuidados" class="section container">
+      <aside class="care-label" aria-labelledby="titulo-cuidados">
+        <div class="care-inner">
+          <h2 id="titulo-cuidados">*Cuidados com a peça*</h2>
+          <ul class="care-list">
+            <li>Lavar à mão</li>
+            <li>Água fria</li>
+            <li>Sabão neutro</li>
+          </ul>
+          <p class="care-dry">Secar à sombra e esticado</p>
+          <p class="care-signature">&#9825; Feito à mão com carinho &#9825;</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <p class="footer-title">Alice Atelier</p>
+        <p class="footer-sub">Crochê artesanal para casa e mesa posta &bull; Anápolis, GO</p>
+      </div>
+      <a href="#" class="btn btn-primary" data-whatsapp-peca="informações sobre encomendas">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
